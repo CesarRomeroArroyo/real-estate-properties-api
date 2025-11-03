@@ -1,0 +1,7 @@
+# Property Images Directory
+
+Place property images here. Supported formats: jpg, jpeg, png, gif, webp
+
+Images will be accessible at:
+http://localhost:5000/uploads/properties/{filename}
+

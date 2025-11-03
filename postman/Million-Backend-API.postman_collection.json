@@ -1,0 +1,229 @@
+{
+  "info": {
+    "name": "Million Backend - Real Estate API",
+    "description": "Postman collection for testing the real estate properties API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Properties",
+      "item": [
+        {
+          "name": "Get All Properties",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/properties",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "properties"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Properties - With Pagination",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/properties?page=1&pageSize=5",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "properties"],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Properties - Filter by Name",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/properties?name=apartment",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "properties"],
+              "query": [
+                {
+                  "key": "name",
+                  "value": "apartment"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Properties - Filter by Address",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/properties?address=colombia",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "properties"],
+              "query": [
+                {
+                  "key": "address",
+                  "value": "colombia"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Properties - Filter by Price Range",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/properties?minPrice=200000000&maxPrice=500000000",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "properties"],
+              "query": [
+                {
+                  "key": "minPrice",
+                  "value": "200000000"
+                },
+                {
+                  "key": "maxPrice",
+                  "value": "500000000"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Properties - Combined Filters with Pagination",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/properties?page=1&pageSize=3&name=apartment&minPrice=300000000&maxPrice=600000000",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "properties"],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "3"
+                },
+                {
+                  "key": "name",
+                  "value": "apartment"
+                },
+                {
+                  "key": "minPrice",
+                  "value": "300000000"
+                },
+                {
+                  "key": "maxPrice",
+                  "value": "600000000"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Property by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/properties/{{propertyId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "properties", "{{propertyId}}"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create Property",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Modern Downtown Apartment\",\n  \"address\": \"123 Main Street, New York, NY\",\n  \"price\": 450000,\n  \"codeInternal\": \"APT-NY-001\",\n  \"year\": 2022,\n  \"owner\": {\n    \"name\": \"John Smith\",\n    \"address\": \"456 Park Avenue, New York, NY\",\n    \"photo\": \"https://example.com/photos/john.jpg\",\n    \"birthday\": \"1985-03-15T00:00:00Z\"\n  },\n  \"image\": \"https://example.com/properties/downtown-apt.jpg\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/properties",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "properties"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Property",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Modern Downtown Apartment - Updated\",\n  \"address\": \"123 Main Street, New York, NY\",\n  \"price\": 475000,\n  \"codeInternal\": \"APT-NY-001\",\n  \"year\": 2022,\n  \"owner\": {\n    \"name\": \"John Smith\",\n    \"address\": \"456 Park Avenue, New York, NY\",\n    \"photo\": \"https://example.com/photos/john.jpg\",\n    \"birthday\": \"1985-03-15T00:00:00Z\"\n  },\n  \"image\": \"https://example.com/properties/downtown-apt-updated.jpg\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/properties/{{propertyId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "properties", "{{propertyId}}"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Property",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/properties/{{propertyId}}",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "properties", "{{propertyId}}"]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000",
+      "type": "string"
+    },
+    {
+      "key": "propertyId",
+      "value": "",
+      "type": "string"
+    }
+  ]
+}
+

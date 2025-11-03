@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>MillionBackend</name>
+    </assembly>
+    <members>
+        <member name="T:MillionBackend.Config.DatabaseSettings">
+            <summary>
+            MongoDB connection configuration
+            </summary>
+        </member>
+        <member name="T:MillionBackend.Dtos.CreatePropertyDto">
+            <summary>
+            DTO for creating a new property
+            </summary>
+        </member>
+        <member name="T:MillionBackend.Dtos.PropertyDetailDto">
+            <summary>
+            DTO for getting complete property details
+            </summary>
+        </member>
+        <member name="T:MillionBackend.Dtos.PropertyListDto">
+            <summary>
+            DTO for listing properties with basic information
+            </summary>
+        </member>
+        <member name="T:MillionBackend.Dtos.UpdatePropertyDto">
+            <summary>
+            DTO for updating an existing property
+            </summary>
+        </member>
+        <member name="T:MillionBackend.Mapping.MappingProfile">
+            <summary>
+            AutoMapper profile for mapping between models and DTOs
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,18 @@
+# EditorConfig for MillionBackend.Tests
+
+root = false
+
+[*.cs]
+# Naming conventions for test methods
+dotnet_diagnostic.IDE1006.severity = none
+
+# Allow long method names for descriptive test names
+dotnet_diagnostic.CA1707.severity = none
+
+# Allow public methods without XML documentation in tests
+dotnet_diagnostic.CS1591.severity = none
+
+# Test methods don't need to be async if they don't await
+dotnet_diagnostic.CS1998.severity = suggestion
+
+

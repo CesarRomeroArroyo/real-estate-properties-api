@@ -1,0 +1,41 @@
+version: "3.8"
+
+services:
+  mongodb:
+    image: mongo:latest
+    container_name: million-mongodb
+    restart: always
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: MillionDB
+    volumes:
+      - mongodb_data:/data/db
+    networks:
+      - million-network
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: million-api
+    restart: always
+    ports:
+      - "5000:5000"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - DatabaseSettings__ConnectionString=mongodb://mongodb:27017
+      - DatabaseSettings__DatabaseName=MillionDB
+      - DatabaseSettings__PropertiesCollectionName=Properties
+    depends_on:
+      - mongodb
+    networks:
+      - million-network
+
+volumes:
+  mongodb_data:
+    driver: local
+
+networks:
+  million-network:
+    driver: bridge

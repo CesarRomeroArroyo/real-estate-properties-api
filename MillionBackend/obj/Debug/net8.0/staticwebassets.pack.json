@@ -1,0 +1,61 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Projects\\tests\\real-estate-properties-api\\MillionBackend\\wwwroot\\.gitkeep",
+      "PackagePath": "staticwebassets\\.gitkeep"
+    },
+    {
+      "Id": "D:\\Projects\\tests\\real-estate-properties-api\\MillionBackend\\wwwroot\\uploads\\.gitkeep",
+      "PackagePath": "staticwebassets\\uploads\\.gitkeep"
+    },
+    {
+      "Id": "D:\\Projects\\tests\\real-estate-properties-api\\MillionBackend\\wwwroot\\uploads\\properties\\.gitkeep",
+      "PackagePath": "staticwebassets\\uploads\\properties\\.gitkeep"
+    },
+    {
+      "Id": "D:\\Projects\\tests\\real-estate-properties-api\\MillionBackend\\wwwroot\\uploads\\properties\\beach-house.jpg",
+      "PackagePath": "staticwebassets\\uploads\\properties\\beach-house.jpg"
+    },
+    {
+      "Id": "D:\\Projects\\tests\\real-estate-properties-api\\MillionBackend\\wwwroot\\uploads\\properties\\country-estate.jpg",
+      "PackagePath": "staticwebassets\\uploads\\properties\\country-estate.jpg"
+    },
+    {
+      "Id": "D:\\Projects\\tests\\real-estate-properties-api\\MillionBackend\\wwwroot\\uploads\\properties\\downtown-apartment.jpg",
+      "PackagePath": "staticwebassets\\uploads\\properties\\downtown-apartment.jpg"
+    },
+    {
+      "Id": "D:\\Projects\\tests\\real-estate-properties-api\\MillionBackend\\wwwroot\\uploads\\properties\\luxury-condo.jpg",
+      "PackagePath": "staticwebassets\\uploads\\properties\\luxury-condo.jpg"
+    },
+    {
+      "Id": "D:\\Projects\\tests\\real-estate-properties-api\\MillionBackend\\wwwroot\\uploads\\properties\\modern-villa.jpg",
+      "PackagePath": "staticwebassets\\uploads\\properties\\modern-villa.jpg"
+    },
+    {
+      "Id": "D:\\Projects\\tests\\real-estate-properties-api\\MillionBackend\\wwwroot\\uploads\\properties\\mountain-cabin.jpg",
+      "PackagePath": "staticwebassets\\uploads\\properties\\mountain-cabin.jpg"
+    },
+    {
+      "Id": "D:\\Projects\\tests\\real-estate-properties-api\\MillionBackend\\wwwroot\\uploads\\properties\\suburban-house.jpg",
+      "PackagePath": "staticwebassets\\uploads\\properties\\suburban-house.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.MillionBackend.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.MillionBackend.props",
+      "PackagePath": "build\\MillionBackend.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.MillionBackend.props",
+      "PackagePath": "buildMultiTargeting\\MillionBackend.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.MillionBackend.props",
+      "PackagePath": "buildTransitive\\MillionBackend.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
